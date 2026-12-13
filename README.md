@@ -26,7 +26,7 @@
 | 프로젝트 | 주요 내용 | 핵심 기술 |
 | :--- | :--- | :--- |
 | [**DeepLearning-Project**](https://github.com/gawounnx/DeepLearning-Project) | ModernBERT-base의 23개 층 표현을 6가지 결합 방식으로 MNLI·SST-2·IMDB에서 비교한 실험. 본 실험 120회와 공개 수치 재현 6회 수행 (2인 팀 · GPU 서버 환경 구축·층 벡터 추출·캐시·순차 실행 대기열·실행 기록 관리) | Python 3.11, PyTorch 2.15, Hugging Face Transformers 5.23 |
-| [**VideoProcessing-Project**](https://github.com/gawounnx/VideoProcessing-Project) | ESPCN 기반 ×4 초해상화 개선·통제 구성을 4개 데이터셋과 3개 시드로 공정 비교하고 Ablation 분석 (2인 팀 · README에 개인별 역할 미기재) | Python, ESPCN, Colab T4 |
+| [**VideoProcessing-Project**](https://github.com/gawounnx/VideoProcessing-Project) | ESPCN ×4 초해상화 개선·통제 구성을 4개 데이터셋과 3개 시드로 공정 비교하고 Ablation 분석 (2인 팀 · ESPCN·손실·진단 구현, Colab T4 에폭 시간 추정, 3-way 비교 데모, 실험·PR 교차 검증) | Python, PyTorch |
 
 ---
 
